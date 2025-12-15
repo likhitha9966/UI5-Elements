@@ -1,0 +1,10 @@
+<mvc:View controllerName="com.likhitha.project1.project1.controller.main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Hello world">
+    <content>
+    <Text id="IDGenText" text="this is kavuri likhitha">
+    </Text>
+    </content>
+    </Page>
+</mvc:View>
